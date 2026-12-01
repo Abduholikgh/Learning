@@ -1,22 +1,22 @@
 #include <unistd.h>
 
-int main(int argv, char* argc[])
+int main(int argc, char *argv[])
 {
-	if (argv == 2)
+	if (argc == 2)
 	{
 		int i;
 
 		i = 0;
-		while(argc[1][i] != '\0')
+		while (argv[1][i] != '\0')
 		{
-			if(argc[1][i] == 'a')
+			if (argv[1][i] == 'a')
 			{
-				write(1, &argc[1][i], 1);
-				write(1, "\n", 1);
+				write(1, "a", 1);
 				break;
 			}
-			i++;
+				i++;
 		}
+		write(1, "\n", 1);
 	}
 	else
 	{
