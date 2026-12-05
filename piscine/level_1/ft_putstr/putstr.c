@@ -5,17 +5,17 @@ void	ft_putstr(char *str);
 
 int	main(int argc, char *argv[])
 {
-	if(argc == 2)
+	if (argc == 2)
 		ft_putstr(argv[argc - 1]);
 	return (0);
 }
 
 void	ft_putstr(char *str)
 {
-	int i;
+	int	i;
 
 	i = 0;
-	while(str[i] != '\0')
+	while (str[i] != '\0')
 	{
 		ft_putchar(str[i]);
 		i++;
