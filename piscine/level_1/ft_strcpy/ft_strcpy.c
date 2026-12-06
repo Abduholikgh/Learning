@@ -1,34 +1,27 @@
 #include <unistd.h>
-#include <stdio.h>
+/*#include <stdio.h>
 
 char	*ft_strcpy(char *s1, char *s2);
 
 int	main()
 {
-	char src[] = "Hallo World";
 	char dest[] = "";
+	char src[] = "Hallo World";
 
-	printf("This is dest => %s", ft_strcpy(src, dest));
+	printf("This is dest => %s", ft_strcpy(dest, src));
 	return (0);
 }
-
+*/
 char	*ft_strcpy(char *s1, char *s2)
 {
-	int i;
-	int j;
+	int	i;
 
 	i = 0;
-	j = 0;
-	while(s1[i] != '\0')
+	while (s2[i] != '\0')
 	{
-		s2[i] = s1[i];
+		s1[i] = s2[i];
 		i++;
 	}
-	s2[i] = '\0';
-	return (s2);
+	s1[i] = '\0';
+	return (s1);
 }
-/*
-1.Edge cases.
-2.This function has to be checked with orginal function.
-3.Comparing it with git code.
-*/
