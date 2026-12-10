@@ -18,9 +18,11 @@ void	ft_rot(char *str)
 	i = 0;
 	while (str[i])
 	{
-		if ((str[i] >= 'A' && str[i] <= 'M') || (str[i] >= 'a' && str[i] <= 'm'))
+		if ((str[i] >= 'A' && str[i] <= 'M')
+			|| (str[i] >= 'a' && str[i] <= 'm'))
 			ft_putchar(str[i] + 13);
-		else if ((str[i] >= 'N' && str[i] <= 'Z') || (str[i] >= 'n' && str[i] <= 'z'))
+		else if ((str[i] >= 'N' && str[i] <= 'Z')
+			|| (str[i] >= 'n' && str[i] <= 'z'))
 			ft_putchar(str[i] - 13);
 		else
 			ft_putchar(str[i]);

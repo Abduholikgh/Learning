@@ -13,12 +13,13 @@ int	main(int argc, char *argv[])
 
 void	ft_rotone(char *str)
 {
-	int i;
+	int	i;
 
 	i = 0;
 	while (str[i])
 	{
-		if ((str[i] >= 'a' && str[i] <= 'y') || (str[i] >= 'A' && str[i] <= 'Y'))
+		if ((str[i] >= 'a' && str[i] <= 'y')
+			|| (str[i] >= 'A' && str[i] <= 'Y'))
 			ft_putchar(str[i] + 1);
 		else if (str[i] == 'z' || str[i] == 'Z')
 			ft_putchar(str[i] - 25);

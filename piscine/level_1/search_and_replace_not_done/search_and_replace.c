@@ -2,19 +2,19 @@
 
 void	ft_loop(char *str4);
 void	ft_putchar(char c);
-int	ft_search(char *str1, char *str2, char *str3);
+int		ft_search(char *str1, char *str2, char *str3);
 
 int	main(int argc, char *argv[])
 {
-	int x;
+	int	x;
 
 	x = 0;
 	if (argc == 4)
 	{
-	x = ft_search(argv[1], argv[2], argv[3]);
-	if (x == 1)
-		ft_loop(argv[1]);
-	ft_putchar('\n');
+		x = ft_search(argv[1], argv[2], argv[3]);
+		if (x == 1)
+			ft_loop(argv[1]);
+		ft_putchar('\n');
 	}
 	else
 		ft_putchar('\n');
@@ -23,19 +23,19 @@ int	main(int argc, char *argv[])
 
 int	ft_search(char *str1, char *str2, char *str3)
 {
-	int i;
-	int j;
+	int	i;
+	int	j;
 
 	i = 0;
 	j = 0;
-	while (str2[j] != '\0')	
+	while (str2[j] != '\0')
 		j++;
-	if(j >= 2)
+	if (j >= 2)
 		return (0);
 	while (str1[i] != '\0')
 	{
 		if (str1[i] == str2[0])
-					str1[i] = str3[0];
+			str1[i] = str3[0];
 		i++;
 	}
 	return (1);
@@ -48,7 +48,7 @@ void	ft_putchar(char c)
 
 void	ft_loop(char *str4)
 {
-	int i;
+	int	i;
 
 	i = 0;
 	while (str4[i])
